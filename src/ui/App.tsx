@@ -5,6 +5,7 @@ import { normalizeCode } from '../net/protocol'
 import { GuestSession, HostSession } from '../net/session'
 import { Avatar, HUMAN_TONE } from './Avatar'
 import { CardView } from './CardView'
+import { Footer } from './Footer'
 import { GuestGame } from './GuestGame'
 import { HostGame } from './HostGame'
 import { GuestLobby, HostLobby, UpdateMsg } from './Lobby'
@@ -331,6 +332,7 @@ export function App() {
             </ol>
           </details>
         </div>
+        <Footer />
       </div>
     </div>
   )

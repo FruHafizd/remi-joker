@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { HostMsg } from '../net/protocol'
 import { GuestSession, HostSession } from '../net/session'
 import { Avatar, HUMAN_TONE } from './Avatar'
+import { Footer } from './Footer'
 import { LEVELS, MODES } from './roster'
 
 type LobbyMsg = Extract<HostMsg, { t: 'lobby' }>
@@ -107,6 +108,7 @@ export function HostLobby({ session, onStart, onCancel }: { session: HostSession
             Batal, tutup room
           </button>
         </div>
+        <Footer />
       </div>
     </div>
   )
@@ -163,6 +165,7 @@ export function GuestLobby({
             Keluar dari room
           </button>
         </div>
+        <Footer />
       </div>
     </div>
   )
